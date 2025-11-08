@@ -7,12 +7,25 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		63B4CE4C2EBD241A00C2D080 /* SunAlarmApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SunAlarmApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		63B4CE4C2EBD241A00C2D080 /* Sunraise.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sunraise.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		630484952EBE370E0093428C /* Exceptions for "SunAlarmApp" folder in "Sunraise" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 63B4CE4B2EBD241A00C2D080 /* Sunraise */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		63B4CE4E2EBD241A00C2D080 /* SunAlarmApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				630484952EBE370E0093428C /* Exceptions for "SunAlarmApp" folder in "Sunraise" target */,
+			);
 			path = SunAlarmApp;
 			sourceTree = "<group>";
 		};
@@ -40,7 +53,7 @@
 		63B4CE4D2EBD241A00C2D080 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				63B4CE4C2EBD241A00C2D080 /* SunAlarmApp.app */,
+				63B4CE4C2EBD241A00C2D080 /* Sunraise.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +61,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		63B4CE4B2EBD241A00C2D080 /* SunAlarmApp */ = {
+		63B4CE4B2EBD241A00C2D080 /* Sunraise */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 63B4CE572EBD241C00C2D080 /* Build configuration list for PBXNativeTarget "SunAlarmApp" */;
+			buildConfigurationList = 63B4CE572EBD241C00C2D080 /* Build configuration list for PBXNativeTarget "Sunraise" */;
 			buildPhases = (
 				63B4CE482EBD241A00C2D080 /* Sources */,
 				63B4CE492EBD241A00C2D080 /* Frameworks */,
@@ -63,11 +76,11 @@
 			fileSystemSynchronizedGroups = (
 				63B4CE4E2EBD241A00C2D080 /* SunAlarmApp */,
 			);
-			name = SunAlarmApp;
+			name = Sunraise;
 			packageProductDependencies = (
 			);
 			productName = SunAlarmApp;
-			productReference = 63B4CE4C2EBD241A00C2D080 /* SunAlarmApp.app */;
+			productReference = 63B4CE4C2EBD241A00C2D080 /* Sunraise.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -78,14 +91,14 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2600;
-				LastUpgradeCheck = 2600;
+				LastUpgradeCheck = 2610;
 				TargetAttributes = {
 					63B4CE4B2EBD241A00C2D080 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
 			};
-			buildConfigurationList = 63B4CE472EBD241A00C2D080 /* Build configuration list for PBXProject "SunAlarmApp" */;
+			buildConfigurationList = 63B4CE472EBD241A00C2D080 /* Build configuration list for PBXProject "Sunraise" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				63B4CE4B2EBD241A00C2D080 /* SunAlarmApp */,
+				63B4CE4B2EBD241A00C2D080 /* Sunraise */,
 			);
 		};
 /* End PBXProject section */
@@ -184,6 +197,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -241,6 +255,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -256,11 +271,12 @@
 				DEVELOPMENT_TEAM = AX2Z5LF5SG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SunAlarmApp/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Loaction is needed for calculate sunrise time.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -288,11 +304,12 @@
 				DEVELOPMENT_TEAM = AX2Z5LF5SG;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SunAlarmApp/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Loaction is needed for calculate sunrise time.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -313,7 +330,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		63B4CE472EBD241A00C2D080 /* Build configuration list for PBXProject "SunAlarmApp" */ = {
+		63B4CE472EBD241A00C2D080 /* Build configuration list for PBXProject "Sunraise" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				63B4CE552EBD241C00C2D080 /* Debug */,
@@ -322,7 +339,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		63B4CE572EBD241C00C2D080 /* Build configuration list for PBXNativeTarget "SunAlarmApp" */ = {
+		63B4CE572EBD241C00C2D080 /* Build configuration list for PBXNativeTarget "Sunraise" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				63B4CE582EBD241C00C2D080 /* Debug */,
